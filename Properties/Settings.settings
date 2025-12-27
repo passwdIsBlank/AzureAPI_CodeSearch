@@ -1,0 +1,15 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Check_Usage_of_Tables.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="Azure_ORG" Type="System.String" Scope="User">
+      <Value Profile="(Default)">AingeruTest</Value>
+    </Setting>
+    <Setting Name="Azure_Project" Type="System.String" Scope="User">
+      <Value Profile="(Default)">API_TEST</Value>
+    </Setting>
+    <Setting Name="Azure_PAT" Type="System.String" Scope="User">
+      <Value Profile="(Default)">DA8MogTkj6zR2fJ7nvD0FpzxhF1YP5hq8szQuGB93FDszkpghNdTJQQJ99BLACAAAAAAAAAAAAASAZDOrYRN</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
